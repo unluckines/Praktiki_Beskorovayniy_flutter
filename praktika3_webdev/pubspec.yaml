@@ -1,0 +1,36 @@
+name: praktika3_webdev
+description: "справочный экран по веб-разработке для практической работы 3"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ресурсы проекта: изображения в папке assets/images
+  assets:
+    - assets/images/html5.png
+    - assets/images/css3.png
+    - assets/images/javascript.png
+    - assets/images/flutter.png
+    - assets/images/git.png
+
+  # кастомный шрифт заголовка, скачан с fonts.google.com
+  fonts:
+    - family: RussoOne
+      fonts:
+        - asset: assets/fonts/RussoOne-Regular.ttf
